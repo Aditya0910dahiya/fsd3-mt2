@@ -50,7 +50,7 @@ npm run dev
 Name: Aditya Dahiya
 Roll Number: 2500320100080
 ## Deploy Link
-Frontend (Render Static Site): https://campuscare-frontend-3y9g.onrender.com
+Frontend (Render Static Site): https://fsd3-mt2-wine.vercel.app/submit
 Backend API (Render Web Service): https://fsd3-mt2-hiia.onrender.com
 Database: MongoDB Atlas (CampusComplaintDB)
 
