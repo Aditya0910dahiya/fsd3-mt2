@@ -7,6 +7,7 @@ const getDashboardStats = async (req, res) => {
     const inProgress = await Complaint.countDocuments({ status: "In Progress" });
     const resolved = await Complaint.countDocuments({ status: "Resolved" });
 
+  
     res.status(200).json({
       total,
       pending,
