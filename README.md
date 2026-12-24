@@ -49,5 +49,5 @@ npm run dev
 ## Student Details
 Name: Aditya Dahiya
 Roll Number: 2500320100080
-## Deploy link 
-http://localhost:5173/submit
+## Deploy Link
+https://fsd3-mt2-wine.vercel.app

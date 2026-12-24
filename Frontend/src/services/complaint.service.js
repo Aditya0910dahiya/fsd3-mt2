@@ -1,4 +1,8 @@
-const API_URL = "http://localhost:5001/api/complaints";
+const API_BASE = (
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? "/api" : "http://localhost:5001/api")
+).replace(/\/+$/, "");
+const API_URL = `${API_BASE}/complaints`;
 
 export const getComplaints = async () => {
   const response = await fetch(API_URL);
