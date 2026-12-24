@@ -1,0 +1,51 @@
+# Campus Facility Complaint Management System
+
+A full-stack web application for students to submit and track campus facility complaints.
+
+## Technologies Used
+- React.js (Vite)
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- React Router
+- Fetch API
+
+## Features
+- Submit campus complaints
+- View all complaints
+- View individual complaint details
+- Update complaint status
+- Delete complaints
+- Dashboard with complaint statistics
+
+## Complaint Categories
+Classroom, Laboratory, Library, Washroom, Electricity, Internet, Other.
+
+## Backend Setup
+cd Backend
+npm install
+
+Create a .env file with:
+PORT=5001
+MONGO_URI=your_mongodb_connection_string
+
+Run:
+npm run dev
+
+## Frontend Setup
+cd Frontend
+npm install
+npm run dev
+
+## API Endpoints
+- POST /api/complaints
+- GET /api/complaints
+- GET /api/complaints/:id
+- PUT /api/complaints/:id
+- DELETE /api/complaints/:id
+- GET /api/dashboard
+
+## Student Details
+Name: Aditya Dahiya
+Roll Number: 2500320100080
