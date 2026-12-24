@@ -8,4 +8,9 @@ services:
     healthCheckPath: /api
     envVars:
       - key: MONGO_URI
+      
         sync: false
+
+
+
+
