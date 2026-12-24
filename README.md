@@ -54,4 +54,3 @@ Frontend (Render Static Site): https://fsd3-mt2-wine.vercel.app/submit
 Backend API (Render Web Service): https://fsd3-mt2-hiia.onrender.com
 Database: MongoDB Atlas (CampusComplaintDB)
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Aditya0910dahiya/fsd3-mt2)
