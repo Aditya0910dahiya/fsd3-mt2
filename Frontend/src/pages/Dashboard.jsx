@@ -9,13 +9,23 @@ function Dashboard() {
     resolved: 0,
   });
 
+  const [error, setError] = useState("");
+
   useEffect(() => {
-    getDashboardStats().then(setStats).catch(console.error);
+    getDashboardStats()
+      .then((data) => {
+        setStats(data);
+        setError("");
+      })
+      .catch((err) => {
+        setError(err.message || "Failed to load dashboard statistics.");
+      });
   }, []);
 
   return (
     <div className="page">
       <h1>Campus Facility Dashboard</h1>
+      {error && <p className="error-text">{error}</p>}
       <div className="stats-grid">
         <div className="stat-card"><h3>Total</h3><p>{stats.total}</p></div>
         <div className="stat-card"><h3>Pending</h3><p>{stats.pending}</p></div>

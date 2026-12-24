@@ -1,7 +1,8 @@
 function StatusBadge({ status }) {
+  const safeStatus = status || "Pending";
   return (
-    <span className={`status-badge ${status.toLowerCase().replace(" ", "-")}`}>
-      {status}
+    <span className={`status-badge ${safeStatus.toLowerCase().replace(" ", "-")}`}>
+      {safeStatus}
     </span>
   );
 }

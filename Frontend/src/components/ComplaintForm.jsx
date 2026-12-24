@@ -33,7 +33,7 @@ function ComplaintForm() {
         description: "",
       });
     } catch (error) {
-      setMessage("Failed to submit complaint.");
+      setMessage(error.message || "Failed to submit complaint.");
     }
   };
 

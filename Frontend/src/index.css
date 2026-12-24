@@ -159,6 +159,22 @@ button:hover {
   font-weight: bold;
 }
 
+.filters-bar {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.error-text {
+  color: #b42318;
+  background: #fee4e2;
+  padding: 10px 14px;
+  border-radius: 7px;
+  margin: 12px 0;
+}
+
 footer {
   text-align: center;
   background: #243b6b;
@@ -170,6 +186,10 @@ footer {
 @media (max-width: 600px) {
   .navbar {
     flex-direction: column;
+  }
+
+  .filters-bar {
+    grid-template-columns: 1fr;
   }
 
   .page {
